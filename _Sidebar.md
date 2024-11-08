@@ -1,5 +1,11 @@
 # サイドバー
 - [ホーム](Home)
-- [使い方](Usage)
+- [使い方](UsageWiki)
+- [document](Docs)
+- [参考](Reference)
+    - [マークダウン](UsageMarkdown)
+    - [clang](UsageClang)
+    - [GIT HUB](UsageGitHub)
+    - [GIT Action](UsageGitAction)
 - [設定](Configuration)
 - [FAQ](FAQ)
