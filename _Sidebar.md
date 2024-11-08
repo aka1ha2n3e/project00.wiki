@@ -2,7 +2,7 @@
 - [ホーム](Home)
 - [使い方](UsageWiki)
 - [document](Docs)
-- [参考](Reference)
+- [参考]
     - [マークダウン](UsageMarkdown)
     - [clang](UsageClang)
     - [GIT HUB](UsageGitHub)
