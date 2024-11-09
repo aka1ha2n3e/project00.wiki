@@ -13,9 +13,11 @@
 
 # 使い方
 ## 入手
+* windows
 1. LLVMをダウンロード/セットアップ
 1. binを環境変数にいれる
 
+* linux
 ```sh
 sudo apt install clang-format clang-tidy
 ```
