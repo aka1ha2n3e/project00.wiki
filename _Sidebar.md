@@ -4,6 +4,8 @@
 - [document](Docs)
 - [参考](Reference)
     - [マークダウン](UsageMarkdown)
+    - [nvim](UsageNvim)
+    - [vs code](UsageVsCode)
     - [clang](UsageClang)
     - [GIT HUB](UsageGitHub)
     - [GIT Action](UsageGitAction)
