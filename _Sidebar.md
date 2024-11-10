@@ -3,7 +3,7 @@
 - [使い方](UsageWiki)
 - [document](Docs)
     - [仕様書](Spec)
-    - [システム設計図][sys]
+    - [システム設計図](sys)
 - [参考](Reference)
     - [マークダウン](UsageMarkdown)
     - [nvim](UsageNvim)
