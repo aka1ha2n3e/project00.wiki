@@ -77,6 +77,10 @@ docker container stop c0
 # 例えばIDがc01234であった場合
 docker rm c0
 ```
+#### 全コンテナの削除
+```sh
+docker rm $(docker ps -aq)
+```
 
 ## DockerCompose
 >もしかしたら先の手順でインストールされていないかもしれません.その場合は各自調べてください.
