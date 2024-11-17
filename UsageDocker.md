@@ -117,6 +117,8 @@ docker compose ls
 docker compose up -d
 # コンテナの停止
 docker compose stop
+# 起動
+docker compose run ${イメージ名}
 # コンテナの起動
 docker compose start
 
