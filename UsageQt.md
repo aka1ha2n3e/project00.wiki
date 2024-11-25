@@ -18,13 +18,13 @@
 
 
 ## 1.基本的なコア機能（QtCoreモジュール）
-### QString: テキスト操作を行うクラス。
-* QString::arg(): 文字列のフォーマット処理。
-* QString::toUpper(): 小文字を大文字に変換。
+* QString: テキスト操作を行うクラス。
+* * QString::arg(): 文字列のフォーマット処理。
+* * QString::toUpper(): 小文字を大文字に変換。
 
-### QFile: ファイル操作を扱うクラス。
-* QFile::open(): ファイルを開く。
-* QFile::readAll(): ファイル全体を読み込む。
+* QFile: ファイル操作を扱うクラス。
+* * QFile::open(): ファイルを開く。
+* * QFile::readAll(): ファイル全体を読み込む。
 
 ### QTimer: タイマー処理を提供。
 * QTimer::start(): タイマーを開始。
