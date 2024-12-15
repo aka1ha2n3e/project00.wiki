@@ -33,7 +33,7 @@ sudo apt install docker-ce
 
 # sudoを求められないようにする
 read -p "sudo無しでドッカーを使えるようにしますか？はい[y]いいえ[それ以外]" response
-if [[ "$response" == y ]]; then
+if [ $response == y ]; then
     sudo usermod -aG docker ${USER}
 fi
 ```
